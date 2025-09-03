@@ -1,0 +1,24 @@
+
+body {
+  padding: 50px;
+  padding-bottom: 500px;
+  background-color: rgb(253, 211, 234);
+}
+
+h2 {
+ color: rgb(255, 151, 238);
+}
+
+p{
+  background-color: rgb(255, 148, 207);
+  padding: 10px;
+}
+
+li{
+  color: rgb(255, 117, 193);
+  padding: 10px;
+}
+
+
+
+
